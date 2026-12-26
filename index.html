@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FNIRSI 2D15P in italiano</title>
+<meta name="description" content="Crea nel browser il firmware in italiano per l'oscilloscopio FNIRSI 2D15P.">
+<style>
+:root { color-scheme: light dark; --bg:#f6f7f5; --card:#fff; --txt:#1c2321; --sub:#55605c; --line:#cdd5d1; --acc:#0b6b57; --onacc:#fff; --warn:#8a4b00; --err:#a92020; }
+@media (prefers-color-scheme: dark) { :root { --bg:#121816; --card:#1b2320; --txt:#e8eeeb; --sub:#a5b2ad; --line:#3a4641; --acc:#5fd0b1; --onacc:#0d1a16; --warn:#f0b160; --err:#ff9a92; } }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--txt); font:17px/1.55 system-ui, "Segoe UI", sans-serif; }
+main { max-width:680px; margin:0 auto; padding:40px 20px 64px; }
+h1 { font-size:2rem; line-height:1.15; margin:0 0 12px; text-wrap:balance; }
+h2 { font-size:1.2rem; margin:40px 0 8px; }
+p { margin:0 0 12px; } li { margin-bottom:6px; } ol, ul { padding-left:22px; }
+a { color:var(--acc); }
+.sub { color:var(--sub); }
+.warn { border:1px solid var(--warn); border-radius:8px; padding:14px 16px; margin:24px 0; }
+.warn strong { color:var(--warn); }
+.drop { display:block; border:2px dashed var(--line); border-radius:10px; background:var(--card); padding:36px 20px; text-align:center; cursor:pointer; }
+.drop:hover, .drop.over { border-color:var(--acc); }
+.drop:focus-within { outline:3px solid var(--acc); outline-offset:3px; }
+.drop b { display:block; font-size:1.1rem; }
+.drop input { position:absolute; opacity:0; width:1px; height:1px; }
+#esito { margin-top:16px; min-height:1.6em; }
+#esito.err { color:var(--err); }
+.btn { display:inline-block; background:var(--acc); color:var(--onacc); font-weight:600; text-decoration:none; padding:12px 20px; border-radius:8px; margin-top:4px; }
+code { font:0.88em ui-monospace, Consolas, monospace; overflow-wrap:anywhere; }
+</style>
+</head>
+<body>
+<main>
+<h1>FNIRSI 2D15P in italiano</h1>
+<p>Scegli il firmware originale e scarica la versione con i menu in italiano. Il file resta sul tuo computer: la modifica avviene nel browser e non viene inviato nulla.</p>
+
+<div class="warn">
+<p><strong>Solo per il modello 2D15P con firmware <span class="versioni"></span>.</strong> Non installarlo su altri modelli.</p>
+<p style="margin:0">Progetto non ufficiale, non collegato a FNIRSI. Lo usi a tuo rischio: un aggiornamento non riuscito può bloccare lo strumento e la modifica potrebbe incidere sulla garanzia.</p>
+</div>
+
+<label class="drop" id="drop">
+<input type="file" id="file" accept=".bin">
+<b>Scegli il firmware originale</b>
+<span class="sub">oppure trascina qui il file <code>.bin</code> del 2D15P</span>
+</label>
+<div id="esito" role="status" aria-live="polite"></div>
+
+<h2>Come si usa</h2>
+<ol>
+<li>Scarica il firmware originale <span class="versioni"></span> per il 2D15P dalla <a href="https://www.fnirsi.com/it/pages/manuals-firmwares">pagina ufficiale FNIRSI</a> e conservane una copia.</li>
+<li>Selezionalo qui sopra e scarica il file in italiano, senza cambiargli nome.</li>
+<li>Con la batteria carica, collega l'oscilloscopio al computer con un cavo USB dati.</li>
+<li>Nel menu dello strumento attiva la connessione USB: sul computer compare come un disco.</li>
+<li>Copia il file italiano dentro quel disco, attendi la fine della copia ed espelli il disco.</li>
+<li>Spegni e riaccendi lo strumento. L'aggiornamento parte da solo: non spegnerlo finché non ha finito.</li>
+<li>Nelle impostazioni scegli la lingua <b style="font-weight:600">Italiano</b>, se non è già attiva.</li>
+</ol>
+
+<h2>Tornare all'originale</h2>
+<p>La procedura dovrebbe essere la stessa, usando il firmware originale. Questo passaggio non è ancora stato provato.</p>
+
+<h2>Cosa cambia</h2>
+<ul>
+<li>L'italiano prende il posto del cinese. L'inglese resta disponibile.</li>
+<li>Vengono modificati solo i testi e i loro riferimenti, non le funzioni di misura o la calibrazione.</li>
+<li>Al posto delle lettere accentate c'è l'apostrofo, perché i caratteri dello strumento non le contengono.</li>
+<li>Un aggiornamento ufficiale successivo può togliere l'italiano. Le nuove versioni compaiono qui solo dopo essere state provate sullo strumento.</li>
+</ul>
+
+<h2>Controllo del file</h2>
+<p class="sub">La pagina controlla il file prima e dopo la modifica. Se qualcosa non corrisponde, non crea nulla.</p>
+<div id="hash"></div>
+</main>
+<script>
+// generato da genera_pagina.py: modifiche come [posizione, byte in esadecimale]
+/*DATI*/const VERSIONI = [{"versione":"V2.7.0.7","nome":"2D15P_V2.7.0.7_260826.bin","dimensione":1203945,"prima":"f35ff1a06f6b295d22b8982c58bb6fc8a02228ff8927e32790f21219e11433ae","dopo":"2de74d569ca4e7a48b479422359a0e4d89a2166f66525204e10b29d473e52692","modifiche":[[44596,"05bf"],[44604,"d2b9"],[67360,"eeaf"],[79912,"afc2"],[91036,"e4b1"],[91044,"d4b8"],[94208,"53616c766100"],[94232,"52756e000000"],[94240,"4d656e750000"],[96128,"a7b1"],[103424,"4f4b00000000"],[104212,"f5c0"],[104908,"bfc2"],[104916,"79b1"],[104924,"2fba"],[107400,"09ba"],[298928,"d8b5"],[298932,"05b0"],[298936,"19b0"],[298952,"cfc2"],[298956,"80bb"],[298960,"34bc"],[298964,"0f"],[298984,"6baf"],[298988,"6abc"],[299000,"adbd"],[299004,"73bc"],[299008,"dac1"],[299012,"5ac1"],[299016,"e5c1"],[299020,"cbbd"],[299048,"58bc"],[299052,"4fbc"],[299056,"61bc"],[299060,"05be"],[299080,"d5bd"],[299084,"c4c1"],[299088,"b7c2"],[299104,"16c3"],[299108,"0ac3"],[299120,"9fc2"],[299124,"d6"],[299128,"8cbc"],[299144,"f4af"],[299148,"e8af"],[299152,"1db6"],[299156,"a1b8"],[299160,"f5c2"],[299164,"7cbc"],[299168,"efb4"],[299176,"46bc"],[299180,"c7c2"],[299184,"cfad"],[299188,"f0c1"],[299192,"a7c2"],[299248,"0ab0"],[299252,"eec2"],[299256,"10c3"],[299260,"1ab2"],[299264,"03c3"],[299268,"fcae"],[299272,"b7bd"],[299276,"97c2"],[299280,"84"],[299320,"dfbd"],[299324,"f3bd"],[299328,"14b0"],[299332,"23bb"],[299716,"d1c0"],[299720,"c1ba"],[299724,"e2c0"],[299728,"3dbc"],[299748,"e7c2"],[299752,"24b4"],[299756,"b1ba"],[299760,"b9c1"],[299764,"00b0"],[299768,"aec1"],[299804,"4dba"],[299812,"b7ad"],[299820,"90ad"],[299828,"0fb0"],[299836,"9cb2"],[299840,"74bb"],[299844,"bab1"],[299848,"a5ba"],[299852,"e2af"],[299856,"cfc1"],[299860,"e9bd"],[299864,"3eba"],[299868,"65bb"],[299872,"18ad"],[299876,"17bf"],[299880,"99ba"],[299884,"dfbd"],[299888,"f2b9"],[299892,"65c1"],[299896,"4fc1"],[299900,"18be"],[300096,"18af"],[300100,"25af"],[300112,"87c2"],[300220,"dcaf"],[300224,"8fc2"],[300228,"dfbd"],[300232,"d7c2"],[300236,"84"],[300240,"fcc2"],[300244,"fcbd"],[300248,"2bbc"],[300252,"c1bd"],[300256,"fbc1"],[300260,"11b7"],[300264,"faaf"],[300268,"ddb5"],[300272,"df"],[300276,"a1c1"],[433390,"496c2072697072697374696e6f20616e6e756c6c61207475747465206c65206d6f646966696368652100436f7272656e74652044432041"],[433552,"43616c696272617a696f6e652066696e6974612e20546f6363612070657220757363697265"],[433590,"0053636f6c6c65676120747574746920692063616e616c6900555342"],[433916,"53656d696f6e6461"],[433935,"4163636f70702e"],[434134,"4d6f646f3a0054757474650044696f646f00566572742e004176766961004f72697a2e"],[434170,"4d6564696100496e666f004e6f726d"],[434186,"53656e6f004573636900447574790053696e670000"],[434208,"00000000000000000000"],[434219,"00000000000000000000000000"],[434233,"00000000000000000000000000"],[434247,"00000000000000000000000000"],[434261,"00000000000000"],[434269,"00000000000000000000000000"],[434283,"00000000000000"],[434291,"00000000000000000000000000"],[434305,"00000000000000"],[434313,"00000000000000000000"],[434324,"00000000000000000000"],[434335,"00000000000000000000"],[434553,"4572726f72652073616c766174616767696f00"],[434599,"47656e657261746f7265207365676e616c6900526573697374656e7a61"],[434660,"456c696d696e617a696f6e652e2e2e"],[434844,"54656e73696f6e6520444300"],[436436,"436f6e6665726d69206c27656c696d696e617a696f6e653f0000"],[436575,"414300000000"],[436582,"444300000000"],[436690,"417474657361206d6973757261206175746f2e2e2e00"],[436713,"4974616c69616e6f004e43562073656e7a6120636f6e746174746f"],[436745,"426174746572696120736361726963612c20737065676e696d656e746f20612062726576650053616c766174616767696f2e2e2e00436f7272656e7465204443206d41004f4b"],[436868,"44757479202b"],[436875,"4d6973757261"],[436882,"4c696e656500"],[436889,"54656d706572617475726100436f6e74696e7569746127004c756d696e6f7369746127"],[436929,"4e6f6d653a206f7363696c6c6f73636f70696f2064612062616e636f203130304d20322063616e616c69000000"],[437027,"4f6666736574"],[437093,"436f7272656e7465204143206d410054656e73696f6e65204143"],[437120,"536f6e64613a"],[437291,"4c617267682e202d004c696d2e2042573a0056657273696f6e6500496d6d6167696e6900536f72672e20413a0043616c636f6c6f3a"],[437345,"4f70657261742e3a004d656d6f7269613a00477269676c69613a00437572736f7269005363616c61202d0046726f6e74653a000000"],[437677,"4c756d2e2067722e3a004f6e646120696e742e"],[437697,"4e2e2073616c69746500506572736973742e3a"],[437717,"53656c657a696f6e61004672657175656e7a610043617061636974612700416d7069657a7a61004c617267682e202b00536f72672e20423a0000"],[437784,"4175746f7465737420696e7465726e6f"],[437801,"4f4646000000"],[438021,"41747465736120747269676765722e2e2e00436f7272656e74652041432041"],[438053,"4f4e00000000"],[438481,"496e666f20646973706f73697469766f004d6f64656c6c6f3a203244313550"],[438517,"5553422061747469766f3a20746f636361206c6f2073636865726d6f20706572207573636972652e"],[438607,"4175746f6d617469636f004c756d2e206f6e64613a0043657263612066617365000000"],[438689,"4d696e696d6f"],[438696,"50756e74690052697072697374696e6f004175746f737065676e2e0053656c2e20747574746f00496e64757474616e7a6100542e20636f6c6f72653a005469706f206f6e64613a0054657374207461737469004e2e2064697363657365000000"],[438919,"416e6e756c6c61004e657373756e61005363616c61202b0043616e616c653a00496d706f73742e0050756c6973636900456c696d696e610053616c7661746f"],[438983,"43616c69627261004d6f737472613a"],[438999,"506572696f646f004d617373696d6f004c696e67756100517561647261"],[439029,"4d69737572650044757479202d0052756d6f726500537563632e0052616d706100507265632e00"]]}];/*FINE*/
+
+const $ = id => document.getElementById(id);
+const esito = $('esito'), drop = $('drop'), file = $('file');
+let url = null, turno = 0;
+const elenco = VERSIONI.map(v => v.versione).join(', ').replace(/, ([^,]*)$/, ' o $1');
+document.querySelectorAll('.versioni').forEach(e => e.textContent = elenco);
+for (const v of VERSIONI) for (const [t, h] of [['originale', v.prima], ['italiano', v.dopo]]) {
+  const p = document.createElement('p'), c = document.createElement('code');
+  c.textContent = h; p.append(`SHA-256 ${v.versione} ${t}`, document.createElement('br'), c); $('hash').append(p);
+}
+
+async function sha(buf) {
+  const h = await crypto.subtle.digest('SHA-256', buf);
+  return [...new Uint8Array(h)].map(b => b.toString(16).padStart(2, '0')).join('');
+}
+function errore(t) { esito.className = 'err'; esito.textContent = t; }
+
+async function converti(f) {
+  const mio = ++turno;
+  if (url) { URL.revokeObjectURL(url); url = null; }
+  esito.className = ''; esito.textContent = 'Controllo del file…';
+  try {
+    if (!globalThis.crypto?.subtle) return errore('Questo browser non permette il controllo del file. Apri la pagina in https con un browser aggiornato.');
+    const d = VERSIONI.some(v => v.dimensione === f.size) ? new Uint8Array(await f.arrayBuffer()) : null;
+    const h = d && await sha(d);
+    if (mio !== turno) return;
+    if (h && VERSIONI.some(v => v.dopo === h)) return errore('Questo file è già in italiano: puoi usarlo così com\'è.');
+    const PATCH = VERSIONI.find(v => v.prima === h);
+    if (!PATCH) return errore(`Questo file non è un firmware originale 2D15P supportato (${elenco}). Non ho creato nessun file. Se la versione è più recente, la traduzione non è ancora pronta.`);
+    for (const [pos, hex] of PATCH.modifiche)
+      for (let i = 0; i < hex.length; i += 2) d[pos + i / 2] = parseInt(hex.substr(i, 2), 16);
+    const ok = await sha(d) === PATCH.dopo;
+    if (mio !== turno) return;
+    if (!ok) return errore('Il controllo finale non è riuscito. Non ho creato nessun file: ricarica la pagina e riprova.');
+    url = URL.createObjectURL(new Blob([d], { type: 'application/octet-stream' }));
+    const p = document.createElement('p'), a = document.createElement('a');
+    p.textContent = 'Firmware ' + PATCH.versione + ' in italiano pronto e verificato. Ha lo stesso nome dell\'originale: salvalo in un\'altra cartella.';
+    a.className = 'btn'; a.id = 'scarica'; a.href = url; a.download = PATCH.nome; a.textContent = 'Scarica il firmware italiano';
+    esito.replaceChildren(p, a);
+  } catch (e) { if (mio === turno) errore('Non riesco a leggere il file. Riprova a selezionarlo.'); }
+}
+file.addEventListener('change', () => { if (file.files[0]) converti(file.files[0]); file.value = ''; });
+addEventListener('dragover', e => { e.preventDefault(); drop.classList.toggle('over', drop.contains(e.target)); });
+addEventListener('drop', e => { e.preventDefault(); drop.classList.remove('over'); if (e.dataTransfer.files[0]) converti(e.dataTransfer.files[0]); });
+</script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+# il firmware di FNIRSI non va pubblicato
+*.bin
+__pycache__/
+da_tradurre.json
