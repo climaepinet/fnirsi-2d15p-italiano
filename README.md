@@ -2,6 +2,8 @@
 
 Traduzione italiana non ufficiale dei menu dell'oscilloscopio FNIRSI 2D15P, per il firmware **V2.7.0.7** (`2D15P_V2.7.0.7_260826.bin`).
 
+## 👉 [Crea il firmware in italiano](https://climaepinet.github.io/fnirsi-2d15p-italiano/)
+
 Qui non c'è il firmware: ci sono solo le modifiche da applicare al file originale, che devi procurarti da FNIRSI.
 
 > **Attenzione.** Progetto non collegato a FNIRSI, senza alcuna garanzia. Un aggiornamento non riuscito può bloccare lo strumento e la modifica potrebbe incidere sulla garanzia. Non installarlo su altri modelli.
@@ -9,7 +11,7 @@ Qui non c'è il firmware: ci sono solo le modifiche da applicare al file origina
 ## Uso dal browser
 
 1. Scarica il firmware originale V2.7.0.7 per il 2D15P dalla [pagina ufficiale FNIRSI](https://www.fnirsi.com/it/pages/manuals-firmwares) e conservane una copia.
-2. Apri la pagina del progetto (`index.html`), seleziona il file e scarica quello in italiano. Tutto avviene sul tuo computer.
+2. Apri la [pagina del progetto](https://climaepinet.github.io/fnirsi-2d15p-italiano/), seleziona il file e scarica quello in italiano. Tutto avviene sul tuo computer.
 
 ## Installazione
 
