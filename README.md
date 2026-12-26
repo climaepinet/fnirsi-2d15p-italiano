@@ -4,6 +4,10 @@ Traduzione italiana non ufficiale dei menu dell'oscilloscopio FNIRSI 2D15P, per 
 
 ## 👉 [Crea il firmware in italiano](https://climaepinet.github.io/fnirsi-2d15p-italiano/)
 
+| Prima | Dopo |
+|---|---|
+| ![Menu originale in cinese](immagini/menu-originale.png) | ![Menu in italiano](immagini/menu-italiano.png) |
+
 Qui non c'è il firmware: ci sono solo le modifiche da applicare al file originale, che devi procurarti da FNIRSI.
 
 > **Attenzione.** Progetto non collegato a FNIRSI, senza alcuna garanzia. Un aggiornamento non riuscito può bloccare lo strumento e la modifica potrebbe incidere sulla garanzia. Non installarlo su altri modelli.
@@ -17,11 +21,17 @@ Qui non c'è il firmware: ci sono solo le modifiche da applicare al file origina
 
 1. Con la batteria carica, collega l'oscilloscopio al computer con un cavo USB dati.
 2. Nel menu dello strumento attiva la connessione USB: sul computer compare come un disco.
-3. Copia il file italiano dentro quel disco, senza cambiargli nome. Attendi la fine della copia ed espelli il disco.
+
+   ![Scheda USB del menu su ON](immagini/menu-usb.png)
+
+3. Copia il file italiano nella cartella `Upgrade file` di quel disco, senza cambiargli nome. Attendi la fine della copia ed espelli il disco.
+
+   ![Cartella Upgrade file](immagini/cartella-upgrade.png)
+
 4. Spegni e riaccendi lo strumento. L'aggiornamento parte da solo: non spegnerlo finché non ha finito.
 5. Nelle impostazioni scegli la lingua **Italiano**, se non è già attiva.
 
-L'installazione della V2.7.0.7 in italiano è stata provata su un 2D15P reale. Per tornare all'originale la procedura dovrebbe essere la stessa, ma non è ancora stata provata.
+L'installazione della V2.7.0.7 in italiano è stata provata su un 2D15P reale. Per tornare all'originale la procedura è la stessa, usando il firmware originale: anche questo passaggio è stato provato.
 
 ## Uso con Python
 

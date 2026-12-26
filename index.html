@@ -27,12 +27,21 @@ a { color:var(--acc); }
 #esito.err { color:var(--err); }
 .btn { display:inline-block; background:var(--acc); color:var(--onacc); font-weight:600; text-decoration:none; padding:12px 20px; border-radius:8px; margin-top:4px; }
 code { font:0.88em ui-monospace, Consolas, monospace; overflow-wrap:anywhere; }
+figure { margin:0; } figure img { display:block; width:100%; height:auto; border:1px solid var(--line); border-radius:6px; }
+figcaption { color:var(--sub); font-size:.88rem; margin-top:6px; }
+.coppia { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; margin-top:24px; }
+li figure { margin:10px 0 14px; max-width:480px; }
 </style>
 </head>
 <body>
 <main>
 <h1>FNIRSI 2D15P in italiano</h1>
 <p>Scegli il firmware originale e scarica la versione con i menu in italiano. Il file resta sul tuo computer: la modifica avviene nel browser e non viene inviato nulla.</p>
+
+<div class="coppia">
+<figure><img src="immagini/menu-originale.png" width="480" height="272" alt="Menu delle impostazioni con le voci in cinese"><figcaption>Prima: firmware originale in cinese</figcaption></figure>
+<figure><img src="immagini/menu-italiano.png" width="480" height="272" alt="Lo stesso menu con le voci in italiano e la lingua Italiano selezionata"><figcaption>Dopo: firmware in italiano</figcaption></figure>
+</div>
 
 <div class="warn">
 <p><strong>Solo per il modello 2D15P con firmware <span class="versioni"></span>.</strong> Non installarlo su altri modelli.</p>
@@ -51,14 +60,16 @@ code { font:0.88em ui-monospace, Consolas, monospace; overflow-wrap:anywhere; }
 <li>Scarica il firmware originale <span class="versioni"></span> per il 2D15P dalla <a href="https://www.fnirsi.com/it/pages/manuals-firmwares">pagina ufficiale FNIRSI</a> e conservane una copia.</li>
 <li>Selezionalo qui sopra e scarica il file in italiano, senza cambiargli nome.</li>
 <li>Con la batteria carica, collega l'oscilloscopio al computer con un cavo USB dati.</li>
-<li>Nel menu dello strumento attiva la connessione USB: sul computer compare come un disco.</li>
-<li>Copia il file italiano dentro quel disco, attendi la fine della copia ed espelli il disco.</li>
+<li>Nel menu dello strumento attiva la connessione USB: sul computer compare come un disco.
+<figure><img src="immagini/menu-usb.png" width="480" height="272" loading="lazy" alt="Scheda USB del menu con il pulsante su ON"><figcaption>La scheda USB, attivata su ON (qui con i menu già in italiano)</figcaption></figure></li>
+<li>Copia il file italiano nella cartella <code>Upgrade file</code> di quel disco, attendi la fine della copia ed espelli il disco.
+<figure><img src="immagini/cartella-upgrade.png" width="1160" height="200" loading="lazy" alt="Esplora file di Windows aperto sulla cartella Upgrade file dell'unità USB"><figcaption>La cartella in cui copiare il file</figcaption></figure></li>
 <li>Spegni e riaccendi lo strumento. L'aggiornamento parte da solo: non spegnerlo finché non ha finito.</li>
 <li>Nelle impostazioni scegli la lingua <b style="font-weight:600">Italiano</b>, se non è già attiva.</li>
 </ol>
 
 <h2>Tornare all'originale</h2>
-<p>La procedura dovrebbe essere la stessa, usando il firmware originale. Questo passaggio non è ancora stato provato.</p>
+<p>La procedura è la stessa, usando il firmware originale V2.7.0.7 al posto di quello italiano. È stata provata su un 2D15P reale.</p>
 
 <h2>Cosa cambia</h2>
 <ul>
